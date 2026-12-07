@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="1440dp"
+    android:height="480dp"
+    android:viewportWidth="1440"
+    android:viewportHeight="480">
+
+    <!-- Fundo principal vinho liso (começando em Y = -50 para eliminar qualquer fresta branca no topo) -->
+    <path
+        android:fillColor="#8A001D"
+        android:pathData="M0,-50 L1440,-50 L1440,380 C1100,540 400,220 0,420 Z" />
+
+    <!-- Faixa curva dourada acompanhando a onda -->
+    <path
+        android:strokeColor="#AD7B1B"
+        android:strokeWidth="16"
+        android:strokeLineCap="round"
+        android:pathData="M20,435 C415,245 1095,555 1420,408" />
+
+</vector>

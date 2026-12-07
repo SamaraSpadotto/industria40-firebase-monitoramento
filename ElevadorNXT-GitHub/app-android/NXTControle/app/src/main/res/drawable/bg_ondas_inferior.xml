@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="1440dp"
+    android:height="320dp"
+    android:viewportWidth="1440"
+    android:viewportHeight="320">
+
+    <!-- Onda 1 (Mais suave e alta no fundo) -->
+    <path
+        android:fillColor="#1A470D0C"
+        android:pathData="M0,120 C400,20 900,240 1440,100 L1440,320 L0,320 Z" />
+
+    <!-- Onda 2 (Camada intermediária cruzada) -->
+    <path
+        android:fillColor="#2E470D0C"
+        android:pathData="M0,180 C500,280 950,60 1440,170 L1440,320 L0,320 Z" />
+
+    <!-- Onda 3 (Camada da frente) -->
+    <path
+        android:fillColor="#47470D0C"
+        android:pathData="M0,220 C380,140 1020,290 1440,210 L1440,320 L0,320 Z" />
+</vector>
